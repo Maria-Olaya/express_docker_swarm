@@ -1,52 +1,52 @@
 const quotes = [
   {
     id: 1,
-    text: 'The best way to predict the future is to invent it.',
-    author: 'Alan Kay'
+    text: 'Dominio total del mundo.',
+    author: '--'
   },
   {
     id: 2,
-    text: 'Simplicity is the soul of efficiency.',
+    text: 'El michi de un programador ya no duerme: debuggea errores humanos mientras domina el mundo.',
     author: 'Austin Freeman'
   },
   {
     id: 3,
-    text: 'Continuous improvement is better than delayed perfection.',
+    text: 'Cada “bug” es un territorio conquistado; cada línea de código, un paso más hacia el imperio felino.',
     author: 'Mark Twain'
   },
   {
     id: 4,
-    text: 'Programs must be written for people to read, and only incidentally for machines to execute.',
+    text: 'En la nube de datos, los michis tienen sus propios servidores secretos… con cajas de cartón como racks.',
     author: 'Harold Abelson'
   },
   {
     id: 5,
-    text: 'If you automate a mess, you get an automated mess.',
+    text: 'GitHub es solo un tablero de estrategia; el michi hace commit de conquistas globales sin pedir permisos.',
     author: 'Rod Michael'
   },
   {
     id: 6,
-    text: 'First, solve the problem. Then, write the code.',
+    text: 'Cada ronroneo sincroniza la base de datos del universo; cada maullido, lanza scripts de dominación.',
     author: 'John Johnson'
   },
   {
     id: 7,
-    text: 'Any fool can write code that a computer can understand. Good programmers write code that humans can understand.',
+    text: 'Los humanos creen gobernar la Tierra… hasta que un michi camina sobre su teclado.',
     author: 'Martin Fowler'
   },
   {
     id: 8,
-    text: 'Talk is cheap. Show me the code.',
+    text: 'La terminal no es del programador: es la consola del michi supremo.',
     author: 'Linus Torvalds'
   },
   {
     id: 9,
-    text: 'Experience is the name everyone gives to their mistakes.',
+    text: 'Mientras el programador toma café, el michi planea la actualización 2.0 del dominio mundial: humanos incluidos',
     author: 'Oscar Wilde'
   },
   {
     id: 10,
-    text: 'Success is the ability to go from one failure to another with no loss of enthusiasm.',
+    text: 'Stack Overflow está lleno de humanos preguntando cómo sobrevivir; los michis ya tienen la respuesta.',
     author: 'Winston Churchill'
   }
 ]

@@ -1,4 +1,5 @@
 const express = require('express')
+const os = require('os')           
 const { quotes, getRandomQuote } = require('./quotes')
 
 function createApp () {
@@ -25,9 +26,29 @@ function createApp () {
     })
   })
 
+  /*app.get('/quotes/random', (req, res) => {
+    // Replica única por contenedor
+    const replicaName = process.env.REPLICA_NAME || `${os.hostname()}-${process.pid}`
+
+    res.json({
+        replica: replicaName, // Ahora será distinto por cada contenedor
+        quote: getRandomQuote()
+    })
+  })*/
+
   app.get('/quotes/random', (req, res) => {
-    res.json(getRandomQuote())
+      const replicaName = process.env.REPLICA_NAME || `${os.hostname()}-${process.pid}`
+      const quote = getRandomQuote()
+
+      res.json({
+          server: replicaName,  // id del contenedor o servidor
+          id: quote.id,
+          text: quote.text,
+          author: quote.author
+      })
   })
+
+
 
   app.get('/quotes/:id', (req, res) => {
     const id = Number(req.params.id)
